@@ -1,4 +1,4 @@
 # DAX Editor 
 
-[[Using DAX Editor]]
-[[Version history]]
+[[Using DAX Editor]]  
+[[Version history]]  

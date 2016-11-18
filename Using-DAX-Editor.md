@@ -1,4 +1,4 @@
-# Using the DAX editor to edit measures in tabular models
+Edit measures in tabular models
 1. Create a tabular model. Save the BIM file.
 2. From the Model menu, select Get Measures from BIM file. This opens a .dax file 
 3. Edit measures in the .dax file. 
